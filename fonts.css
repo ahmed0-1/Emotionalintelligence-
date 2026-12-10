@@ -1,0 +1,24 @@
+/* خط Almarai (رخصة OFL) — نزّله من Google Fonts وضعه في مجلد fonts بنفس هذه الأسماء:
+   Almarai-Regular.ttf / Almarai-Bold.ttf / Almarai-ExtraBold.ttf
+   ولو الملفات مش موجودة، التطبيق بيشتغل بخط الجهاز العربي تلقائيًا. */
+@font-face {
+  font-family: "Almarai";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./Almarai-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Almarai";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./Almarai-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Almarai";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("./Almarai-ExtraBold.ttf") format("truetype");
+}
